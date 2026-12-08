@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The aggregated dataset in this repository (data/north-east-lottery.json) is licensed
+under the Creative Commons Attribution 4.0 International Licence. You are free to share
+and adapt it for any purpose, provided you give appropriate credit (see CITATION.cff),
+provide a link to the licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Peter Neal (ORCID 0009-0005-8101-5785), published by Redcar & Cleveland
+Voluntary Development Agency (RCVDA).
+
+Underlying sources carry their own licences and are acknowledged in README.md:
+National Lottery grants data (DCMS, via data.gov.uk) and ONS and HM Treasury series are
+Crown copyright, released under the Open Government Licence v3.0
+(https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).

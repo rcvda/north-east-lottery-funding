@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "National Lottery good-cause funding to the North East of England, 1995–2026"
+abstract: >-
+  Every National Lottery good-cause grant awarded to organisations whose registered
+  region is the North East of England, 1995–2026, by local authority, good-cause area,
+  distributor, recipient and year, with ONS mid-year population and HM Treasury GDP
+  deflators for per-resident and real-terms analysis. Derived from the DCMS National
+  Lottery grants database (export 26/08/2026).
+type: dataset
+authors:
+  - family-names: Neal
+    given-names: Peter
+    orcid: "https://orcid.org/0009-0005-8101-5785"
+    affiliation: "Redcar & Cleveland Voluntary Development Agency (RCVDA)"
+publishers:
+  - name: "Redcar & Cleveland Voluntary Development Agency (RCVDA)"
+license: CC-BY-4.0
+date-released: 2026-12-08
+keywords:
+  - National Lottery
+  - good causes
+  - grant funding
+  - North East England
+  - Tees Valley
+  - voluntary and community sector
