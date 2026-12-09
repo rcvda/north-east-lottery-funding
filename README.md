@@ -49,3 +49,9 @@ https://purge.jsdelivr.net/gh/rcvda/north-east-lottery-funding@main/data/north-e
 The aggregated dataset in this repo is released under **CC BY 4.0** (see `LICENSE`); the underlying
 DCMS grants data is Open Government Licence v3.0, ONS and HM Treasury data likewise. Please cite as
 in `CITATION.cff`: Peter Neal (author, ORCID 0009-0005-8101-5785), RCVDA (publisher).
+
+The CC BY 4.0 licence is derived from the source, not chosen independently: the underlying DCMS,
+ONS and HM Treasury data are all Open Government Licence (OGL), which is attribution-only (commercial
+use permitted, no share-alike) and expressly compatible with CC BY 4.0. The compiled dataset
+therefore reflects its source as CC BY 4.0, with no added NonCommercial or ShareAlike restriction -
+the same basis as the sister dataset `tees-valley-vcse-sector`.
